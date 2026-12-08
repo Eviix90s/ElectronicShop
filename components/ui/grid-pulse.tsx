@@ -81,8 +81,9 @@ export function GridPulse({
   maxLit = 180,
   avoid = TEXT_SELECTOR,
   attach = "section",
-  hueTop = 60,
-  hueSpan = 270,
+  // Rosa en toda la página: sin giro de matiz entre filas.
+  hueTop = 330,
+  hueSpan = 0,
   saturation = 94,
   className,
   style,
